@@ -1,0 +1,7 @@
+{
+  "extends": "../tsconfig.json",
+  "compilerOptions": { "paths": { "phaser": ["./stubs/phaser.ts"] }, "types": [], "noEmit": true },
+  "include": ["./*.ts", "./*.d.ts", "./stubs/*.ts", "../src/game/config/constants.ts", "../src/game/world/*.ts", "../src/game/inventory/*.ts",
+    "../src/game/economy/Economy.ts", "../src/game/upgrades/*.ts", "../src/game/mining/AutoMinePlanner.ts", "../src/game/offline/*.ts",
+    "../src/game/save/*.ts", "../src/game/state/GameState.ts", "../src/game/audio/SoundFX.ts"]
+}
